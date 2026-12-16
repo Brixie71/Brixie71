@@ -1,8 +1,14 @@
-# Hi, I'm Jhon Brix
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:7aa2f7,100:bb9af7&height=230&section=header&text=Jhon%20Brix&fontSize=68&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Web%20Developer%20%C2%B7%20Manual%20Software%20Tester&descSize=16&descAlignY=56&animation=fadeIn" alt="Jhon Brix" width="100%"/>
+</div>
+
+<div align="center">
 
 **Full-Stack Web Developer** · **Manual Software Tester**
 
 I build web applications with Laravel and React — and I break them (gently) with well-written test cases before anyone else gets to.
+
+</div>
 
 ---
 
@@ -20,29 +26,40 @@ I build web applications with Laravel and React — and I break them (gently) wi
 
 ## Tech Stack
 
-### Languages
-
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
-
-### Frameworks & Runtime
-
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
-
-### Databases & Caching
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white)
-
-### Containers & Tooling
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Podman](https://img.shields.io/badge/Podman-892CA0?style=for-the-badge&logo=podman&logoColor=white)
+<table>
+  <tr>
+    <td width="20%"><b>Languages</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+      <img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white" alt="CSS"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Frameworks &amp; Runtime</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel"/>
+      <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React"/>
+      <img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Databases &amp; Caching</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+      <img src="https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Containers &amp; Tooling</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+      <img src="https://img.shields.io/badge/Podman-892CA0?style=for-the-badge&logo=podman&logoColor=white" alt="Podman"/>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -65,28 +82,52 @@ Testing is where the developer meets the user. I design and run manual test pass
 
 ## Projects
 
-A few things I have built. Full list at [github.com/Brixie71?tab=repositories](https://github.com/Brixie71?tab=repositories).
+<table>
+  <tr>
+    <td width="50%">
+      <b><a href="https://github.com/Brixie71/TestOps">TestOps</a></b><br/>
+      <sub>Laravel-based testing management platform — projects, test suites, test cases, executions, results and defects, with role-based access control</sub>
+    </td>
+    <td width="50%">
+      <b><a href="https://github.com/Brixie71/RBAC-UAC">RBAC-UAC</a></b><br/>
+      <sub>Role-based access control and user access management, built with PHP</sub>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <b><a href="https://github.com/Brixie71/Personal-Financial-Management-System-PFIMS-">PFIMS</a></b><br/>
+      <sub>Personal Financial Management System built with Laravel (Blade)</sub>
+    </td>
+    <td>
+      <b><a href="https://github.com/Brixie71/AI-Calendar">AI-Calendar</a></b><br/>
+      <sub>AI-assisted calendar for tracking business objectives, tasks and deadlines</sub>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <b><a href="https://github.com/Brixie71/myPortfolio">myPortfolio</a></b><br/>
+      <sub>My personal portfolio site, built with JavaScript</sub>
+    </td>
+    <td>
+      <b><a href="https://github.com/Brixie71/PRMSRemastered">PRMSRemastered</a></b><br/>
+      <sub>Police Record Management System, remastered in Java</sub>
+    </td>
+  </tr>
+</table>
 
-| Project | What it is |
-| --- | --- |
-| **[TestOps](https://github.com/Brixie71/TestOps)** | Laravel-based testing management platform — projects, test suites, test cases, executions, results and defects, with role-based access control |
-| **[RBAC-UAC](https://github.com/Brixie71/RBAC-UAC)** | Role-based access control and user access management, built with PHP |
-| **[PFIMS](https://github.com/Brixie71/Personal-Financial-Management-System-PFIMS-)** | Personal Financial Management System built with Laravel (Blade) |
-| **[AI-Calendar](https://github.com/Brixie71/AI-Calendar)** | AI-assisted calendar for tracking business objectives, tasks and deadlines |
-| **[myPortfolio](https://github.com/Brixie71/myPortfolio)** | My personal portfolio site, built with JavaScript |
-| **[PRMSRemastered](https://github.com/Brixie71/PRMSRemastered)** | Police Record Management System, remastered in Java |
+Full list at [github.com/Brixie71?tab=repositories](https://github.com/Brixie71?tab=repositories).
 
 ---
 
 ## GitHub Stats
 
-<table>
+<table align="center">
   <tr>
     <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=Brixie71&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Jhon Brix GitHub stats" width="495"/>
+      <img src="https://github-readme-stats.vercel.app/api?username=Brixie71&show_icons=true&theme=tokyonight&hide_border=true&hide_title=true&include_all_commits=true&count_private=true" alt="Jhon Brix GitHub stats" width="480"/>
     </td>
     <td>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Brixie71&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" width="320"/>
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Brixie71&layout=compact&theme=tokyonight&hide_border=true&hide_title=true&langs_count=8" alt="Top languages" width="320"/>
     </td>
   </tr>
 </table>
@@ -147,3 +188,7 @@ jobs:
 ```
 
 </details>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:bb9af7,50:7aa2f7,100:1a1b26&height=130&section=footer" alt="" width="100%"/>
+</div>
